@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Estudiantes</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 40px auto; }
+        h1 { color: #0056b3; }
+        li { background-color: #f0f0f0; padding: 10px; margin-bottom: 5px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>🎓 Lista de Estudiantes - Clase de Despliegue AWS</h1>
+    <ul>
+        {% for student in students %}
+            <li><strong>{{ student.name }}</strong> está en el curso de <strong>{{ student.course }}</strong></li>
+        {% empty %}
+            <p>Aún no hay estudiantes registrados.</p>
+        {% endfor %}
+    </ul>
+</body>
+</html>
